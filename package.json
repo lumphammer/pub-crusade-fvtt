@@ -37,7 +37,7 @@
     "@lumphammer/investigator-fvtt-types": "^1.16.0",
     "@lumphammer/shared-fvtt-bits": "workspace:^",
     "@radix-ui/react-switch": "^1.4.1",
-    "@swc/plugin-emotion": "^7.0.3",
+    "@swc/plugin-emotion": "^20.0.3",
     "@types/fs-extra": "^11.0.4",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
