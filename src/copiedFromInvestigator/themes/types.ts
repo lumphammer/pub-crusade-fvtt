@@ -22,7 +22,5 @@ export interface ThemeV1 extends ThemeSeedV1 {
     // success: string;
   };
 
-  logo: ThemeSeedV1["logo"] & {
-    fontScaleFactor: number;
-  };
+  logo: ThemeSeedV1["logo"];
 }
