@@ -94,7 +94,6 @@ export const TabContainer = ({
               <label
                 htmlFor={htmlId}
                 tabIndex={0}
-                className={theme.tabClass}
                 css={{
                   display: "flex",
                   flexDirection: "column",
@@ -123,7 +122,7 @@ export const TabContainer = ({
         })}
       </div>
       <div
-        className={`tab-content ${theme.panelClass ?? ""}`}
+        className="tab-content"
         css={{
           flex: 1,
           position: "relative",

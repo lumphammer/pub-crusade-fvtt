@@ -3,8 +3,6 @@ import { CSSObject, ThemeSeedV1 } from "@lumphammer/investigator-fvtt-types";
 import { irid } from "../irid/irid";
 import { ThemeV1 } from "./types";
 
-const defaultFontScaleFactor = 14;
-
 /**
  * Given two colors, create a third which is the result of overlaying the second
  * on the first
@@ -135,10 +133,7 @@ export const themeFactory = (seed: ThemeSeedV1): ThemeV1 => {
       danger: danger.toString(),
       // success: success.toString(),
     },
-    logo: {
-      ...seed.logo,
-      fontScaleFactor: seed.logo.fontScaleFactor ?? defaultFontScaleFactor,
-    },
+    logo: seed.logo,
     // cards: {
     //   base: cardBase,
     //   area: {
