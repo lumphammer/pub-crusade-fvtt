@@ -3,7 +3,7 @@ packages:
 blockExoticSubdeps: false
 catalog:
   "fvtt-types": "14.366.0-beta.20261027064042"
-  "vite": "^8.4.0"
+  "vite": "^8.4.1"
   "vitest": "^5.1.2"
 
   # - "@types/earcut": "3.0.0"
@@ -12,7 +12,11 @@ catalog:
 overrides:
   # @swc/plugin-emotion is a wasm plugin tied to the swc_core ABI, so @swc/core
   # (via @vitejs/plugin-react-swc) has to be at least as new as the plugin needs
-  "@swc/core": "^1.16.22"
+  "@swc/core": "^1.16.30"
+  # @lumphammer/investigator-fvtt-types builds its CSSObject on csstype (a
+  # peer), and Emotion builds its own on csstype too: they only match when
+  # both see the same csstype
+  csstype: ^3.2.4
   fvtt-types: "catalog:"
   vite: "catalog:"
   vitest: "catalog:"
