@@ -13,6 +13,10 @@ overrides:
   # @swc/plugin-emotion is a wasm plugin tied to the swc_core ABI, so @swc/core
   # (via @vitejs/plugin-react-swc) has to be at least as new as the plugin needs
   "@swc/core": "^1.16.30"
+  # @lumphammer/investigator-fvtt-types builds its CSSObject on csstype (a
+  # peer), and Emotion builds its own on csstype too: they only match when
+  # both see the same csstype
+  csstype: ^3.2.4
   fvtt-types: "catalog:"
   vite: "catalog:"
   vitest: "catalog:"
